@@ -1,0 +1,19 @@
+{
+  "name": "polaris-software-task-",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {  
+  "clean-report": "rm -rf playwright-report",
+  "test": "npm run clean-report && playwright test",
+  "test:ui": "npm run clean-report && playwright test --project=ui-tests",
+  "test:api": "npm run clean-report && playwright test --project=api-tests",
+  "report": "playwright show-report"},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.8.1"
+  }
+}
