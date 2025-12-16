@@ -116,7 +116,5 @@ After test execution:
 
 ## 👤 Author
 
-**Omer Karacam*
-- GitHub: [@omerfarukk1](https://github.com/omerfarukk1)
 - Framework: Playwright + TypeScript
-- Date: October 2025
+- Date: December 2025
